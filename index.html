@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title> Modern Furniture Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <!-- <div class="top-bar">
+        <div class="container">
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <span class="top-bar-text">eCommerce Website</span>
+        </div>
+    </div> -->
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/1.jpg" alt="Furniro Logo" class="logo-image">
+                    <h1>Furniro</h1>
+                </div>
+                <nav class="nav">
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-icons">
+                    <i class="fas fa-user"></i>
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-badge">New Arrival</span>
+                        <h2>Discover Our New Collection</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+                        <button class="btn-primary" onclick="window.location.href='shop.html'">SHOP NOW</button>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=400&fit=crop" alt="Modern Chair">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Browse The Range Section -->
+            <section class="browse-range">
+                <h3>Browse The Range</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <div class="range-cards">
+                    <div class="range-card" data-category="dining">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Dining">
+                        <h4>Dining</h4>
+                    </div>
+                    <div class="range-card" data-category="living">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Living">
+                        <h4>Living</h4>
+                    </div>
+                    <div class="range-card" data-category="bedroom">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Bedroom">
+                        <h4>Bedroom</h4>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Products Section -->
+            <section class="our-products">
+                <div class="section-header">
+                    <h3>Our Products</h3>
+                    <a href="shop.html" class="view-all-btn">View All Products</a>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card" data-category="dining">
+                        <div class="product-badge discount">-30%</div>
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Syltherine">
+                        <h4>Syltherine</h4>
+                        <div class="product-price">
+                            <span class="current-price">Rp 2.500.000</span>
+                            <span class="old-price">3.500.000</span>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="living">
+                        <div class="product-badge discount">-50%</div>
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Leviosa">
+                        <h4>Leviosa</h4>
+                        <div class="product-price">
+                            <span class="current-price">Rp 2.500.000</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-add-cart">Add to cart</button>
+                            <div class="action-icons">
+                                <i class="fas fa-share"></i>
+                                <i class="fas fa-balance-scale"></i>
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="living">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Lolito">
+                        <h4>Lolito</h4>
+                        <div class="product-price">
+                            <span class="current-price">Rp 7.000.000</span>
+                            <span class="old-price">14.000.000</span>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="dining">
+                        <div class="product-badge new">New</div>
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=300&fit=crop" alt="Respira">
+                        <h4>Respira</h4>
+                        <div class="product-price">
+                            <span class="current-price">Rp 500,000</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Additional Content Sections -->
+            <div class="additional-content">
+                <!-- Tips & Tricks Section -->
+                <section class="tips-tricks">
+                    <div class="section-header">
+                        <h3>Tips & Tricks</h3>
+                        <button class="load-more-btn" id="loadMoreTips">Load More</button>
+                    </div>
+                    <div class="tips-container">
+                        <div class="tip-card">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=150&fit=crop" alt="Clean Office Setup">
+                            <div class="tip-content">
+                                <h4>Clean look working</h4>
+                                <p>Create a minimalist workspace that boosts productivity and focus.</p>
+                                <span class="tip-date">15 Dec 2024</span>
+                            </div>
+                        </div>
+                        <div class="tip-card">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=150&fit=crop" alt="Kitchen Setup">
+                            <div class="tip-content">
+                                <h4>Make your cooking activity more fun with good setup</h4>
+                                <p>Transform your kitchen into an inspiring space for culinary creativity.</p>
+                                <span class="tip-date">20 Jan 2024</span>
+                            </div>
+                        </div>
+                        <div class="tip-card hidden-tip">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=150&fit=crop" alt="Living Room">
+                            <div class="tip-content">
+                                <h4>Living room arrangement tips</h4>
+                                <p>Maximize comfort and style in your living space with these expert tips.</p>
+                                <span class="tip-date">10 Jan 2024</span>
+                            </div>
+                        </div>
+                        <div class="tip-card hidden-tip">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=200&h=150&fit=crop" alt="Bedroom">
+                            <div class="tip-content">
+                                <h4>Bedroom sanctuary design</h4>
+                                <p>Create a peaceful retreat for better sleep and relaxation.</p>
+                                <span class="tip-date">5 Jan 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+                <!-- Setup with hiroFurniture Section -->
+                <section class="setup-section">
+                    <div class="setup-header">
+                        <h3>Are your setup with hiroFurniture</h3>
+                        
+                    </div>
+                    <div class="setup-images">
+                        <!-- Main Featured Image -->
+                        <div class="setup-image main-featured" data-room="dining">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop" alt="Dining Room">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Dining Room</h4>
+                                    <p>Elegant dining solutions for every home</p>
+                                    <button class="explore-btn">Explore Collection</button>
+                                </div>
+                            </div>
+                            <div class="image-badge">
+                                <i class="fas fa-star"></i>
+                                <span>Featured</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Secondary Large Image -->
+                        <div class="setup-image secondary-large" data-room="bedroom">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=350&fit=crop" alt="Bedroom">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Bedroom</h4>
+                                    <p>Comfortable sleep space design</p>
+                                    <button class="explore-btn">View Products</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Medium Images Row -->
+                        <div class="setup-image medium" data-room="office">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=250&fit=crop" alt="Office Space">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Office</h4>
+                                    <p>Productive workspace</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="setup-image medium" data-room="kitchen">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=250&fit=crop" alt="Kitchen">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Kitchen</h4>
+                                    <p>Modern kitchen design</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Small Images Row -->
+                        <div class="setup-image small" data-room="living">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop" alt="Living Room">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Living Room</h4>
+                                    <p>Cozy living spaces</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="setup-image small" data-room="outdoor">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop" alt="Outdoor">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Outdoor</h4>
+                                    <p>Garden furniture</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="setup-image small" data-room="bathroom">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop" alt="Bathroom">
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h4>Bathroom</h4>
+                                    <p>Modern bathroom</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="setup-actions">
+                        <button class="btn-primary setup-cta">View All Collections</button>
+                        <button class="btn-secondary setup-cta">Get Design Consultation</button>
+                    </div>
+                </section>
+
+                <!-- Stay Connected & Updated Section -->
+                <section class="connect-update-section">
+                    <div class="stay-connected">
+                        <h3>Stay Connected</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" data-platform="facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link" data-platform="instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link" data-platform="twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="stay-updated">
+                        <h3>Stay Updated</h3>
+                        <p>Subscribe to our newsletter for the latest furniture trends and exclusive offers</p>
+                        <div class="newsletter">
+                            <input type="email" placeholder="Enter your email" id="newsletterEmail">
+                            <button class="btn-subscribe" id="subscribeBtn">Subscribe</button>
+                        </div>
+                        <div class="newsletter-status" id="newsletterStatus"></div>
+                    </div>
+                </section>
+            </div>
+        
+    </main>
+
+    <script src="js/custom.js"></script>
+</body>
+</html>
